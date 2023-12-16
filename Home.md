@@ -10,6 +10,8 @@ Delta table on AWS
 
 * https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-format-delta-lake.html
 * https://stackoverflow.com/questions/61769528/writing-delta-lake-to-aws-s3-without-databricks
+* Why PySpark append and overwrite write operations are safer in Delta Lake than Parquet tables:
+    * https://delta.io/blog/2022-11-01-pyspark-save-mode-append-overwrite-error/
 
 How to write to s3 bucket:
 
