@@ -1,4 +1,4 @@
-## Official documentation:
+Official documentation:
 
 * pyspark: https://spark.apache.org/docs/latest/api/python/getting_started/install.html
 * spark: https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html#overview
@@ -6,12 +6,12 @@
 
 
 
-## Delta table on AWS
+Delta table on AWS
 
 * https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-format-delta-lake.html
 * https://stackoverflow.com/questions/61769528/writing-delta-lake-to-aws-s3-without-databricks
 
-## How to write to s3 bucket:
+How to write to s3 bucket:
 
 * https://stackoverflow.com/questions/45869510/pyspark-save-dataframe-to-s3
 * https://towardsai.net/p/programming/pyspark-aws-s3-read-write-operations
