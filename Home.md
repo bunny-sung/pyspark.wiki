@@ -1,39 +1,34 @@
-
 ## Official documentation:
 
-https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html
+* pyspark: https://spark.apache.org/docs/latest/api/python/getting_started/install.html
+* spark: https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html#overview
 
-https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html
 
 
 
 ## Delta table on AWS
 
-https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-format-delta-lake.html
-
-https://stackoverflow.com/questions/61769528/writing-delta-lake-to-aws-s3-without-databricks
+* https://docs.aws.amazon.com/glue/latest/dg/aws-glue-programming-etl-format-delta-lake.html
+* https://stackoverflow.com/questions/61769528/writing-delta-lake-to-aws-s3-without-databricks
 
 ## How to write to s3 bucket:
 
-https://stackoverflow.com/questions/45869510/pyspark-save-dataframe-to-s3
+* https://stackoverflow.com/questions/45869510/pyspark-save-dataframe-to-s3
+* https://towardsai.net/p/programming/pyspark-aws-s3-read-write-operations
 
-https://towardsai.net/p/programming/pyspark-aws-s3-read-write-operations
+Partition:
 
-## Partition:
-
-https://sparkbyexamples.com/spark/spark-partitioning-understanding/
+* https://sparkbyexamples.com/spark/spark-partitioning-understanding/
 
 Tips on speed optimization:
 
-https://community.databricks.com/t5/data-engineering/s3-write-to-bucket-best-performance-tips/td-p/4482
+* https://community.databricks.com/t5/data-engineering/s3-write-to-bucket-best-performance-tips/td-p/4482
 
+Parallel process:
 
+* https://towardsdatascience.com/3-methods-for-parallelization-in-spark-6a1a4333b473
+* https://medium.com/analytics-vidhya/boosting-apache-spark-application-by-running-multiple-parallel-jobs-25d13ee7d2a6
 
-
-## Parallel process:
-
-https://towardsdatascience.com/3-methods-for-parallelization-in-spark-6a1a4333b473
-https://medium.com/analytics-vidhya/boosting-apache-spark-application-by-running-multiple-parallel-jobs-25d13ee7d2a6
 Some discussion on writing parallely on partition. Looks like a direction to go, but I still couldn't get it to work:
 
-https://community.databricks.com/t5/data-engineering/how-to-parallelly-merge-data-into-partitions-of-databricks-delta/td-p/12095
+* https://community.databricks.com/t5/data-engineering/how-to-parallelly-merge-data-into-partitions-of-databricks-delta/td-p/12095
